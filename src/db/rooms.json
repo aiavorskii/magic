@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "test_room",
+        "description": "This is a test room",
+        "color": "0xff8f00"
+    },
+    {
+        "id": 2,
+        "name": "test_room_2",
+        "description": "This is a test room 2",
+        "color": "0x00ff8f"
+    }
+]
